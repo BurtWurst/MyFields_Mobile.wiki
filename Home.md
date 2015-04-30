@@ -10,6 +10,8 @@ Beyond field management, the app also includes functionality for farmers to take
 
 The MyFields Mobile app is meant to provide several key features of the MyFields website for a user on the move. The critical aspects, and currently the only two implemented, are field management and pest sampling. It is also designed to work offline, as a user may not always have access to the internet when out in a field in rural Kansas (for example). Therefore, it must store both user credentials and data objects locally to the phone when not working in memory, as well as synchronizing with the website.
 
+The target audience for this app is both individual and commercial growers, and as such, the user interface of the app is designed to be simple and straightforward, as agricultural personnel are rarely fond of complex technology. The interface is also intended to closely match the MyFields website, and needs to be very similar between the apps as well. This intention is to ease user transition between any of the three interfaces; i.e. a user that is familiar with the website should also be almost immediately comfortable using the Android OR iOS applications as well, and vice versa.
+
 ## Home Screen and Startup
 
 The app achieves this by compartmentalizing each piece of functionality into its own separate views and data models. On startup, once the user has logged in if their credentials are not stored, they will be presented with a view that lists each piece of functionality the app provides; currently only field management and pest sampling. This page acts as the home screen for the app.
@@ -26,4 +28,14 @@ To implement this ideal, the user is initially presented with a list of their fi
 
 Once a user has selected a field, they are taken to the corresponding information page regarding that field. Currently, this will display information regarding that field, as well as a dropdown of pest sample history and planting history for that field. In the future, field information will also be editable from this page, though a user must go to a Planting < ADD LINK HERE > page or Pest Sample < ADD LINK HERE > page to edit those items. See SpecificFieldInfo < ADD LINK HERE > page for reference.
 
-From the SpecificFieldInfo < ADD LINK HERE > page, a user may go to the SpecificPestSampleInfo < ADD LINK HERE > page or the SpecificPlantingInfo < ADD LINK HERE > page to get more information about a previous pest sample or a planting associated with this field. In the future, a user will also be able to edit their planting or pest sample history from these pages. See the previous links for reference.
+From the SpecificFieldInfo < ADD LINK HERE > page, a user may go to the SpecificPestSampleInfo < ADD LINK HERE > page or the SpecificPlantingInfo < ADD LINK HERE > page to get more information about a previous pest sample or a planting associated with this field. In the future, a user will also be able to edit their planting or pest sample history from these pages. See the above links for reference.
+
+## Pest Sampling
+
+The pest sampling side of the app is designed for a user to take pest samples for a particular field, to track pest movements, get treatment recommendations, and track the growth of pests throughout their fields. It is designed to closely mimic the MyFields website pest sampler, and uses many resource values derived directly from the MyFields website, such as help text and lookup tables.
+
+Initially, the user is presented with a list of sampling methods. See the PS_Sample_Method < ADD LINK HERE > page for more information. Once a user has clicked on a sample, the description of that sampling method will show in a popup box, with the option to continue or go back. This is to confirm that a user has selected the correct sampling method for the pest they need.
+
+Once continue is pressed, the user will be presented with a list of their fields and asked to select one to associate with this pest sample. See the PS_Field_List < ADD LINK HERE > page for more information. A pest sample must always be associated with a particular field, though in the future a user will have the option to create a new field from this page.
+
+After a user has selected a field, a determination must be made on where to go based on the sampling method. Currently, the only implemented sampling method is the Greenbug Sample. For Greenbug samples, a user will be taken to the Control Cost and Crop Value page of the pest sampler. See PS_Control_Cost_Crop_Value < ADD LINK HERE > page for more details. A user must select both a control cost and crop value, as these values will be used in making a treatment recommendation; therefore, if a user has not selected one or both of these values, an error popup will be generated once they click continue.
