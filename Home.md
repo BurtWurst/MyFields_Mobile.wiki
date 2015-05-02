@@ -12,6 +12,8 @@ The MyFields Mobile app is meant to provide several key features of the MyFields
 
 The target audience for this app is both individual and commercial growers, and as such, the user interface of the app is designed to be simple and straightforward, as agricultural personnel are rarely fond of complex technology. The interface is also intended to closely match the MyFields website, and needs to be very similar between the apps as well. This intention is to ease user transition between any of the three interfaces; i.e. a user that is familiar with the website should also be almost immediately comfortable using the Android OR iOS applications as well, and vice versa.
 
+See the associated Design Document in the repository for more details about design decisions and diagrams.
+
 ## Home Screen and Startup
 
 The app achieves this by compartmentalizing each piece of functionality into its own separate views and data models. On startup, once the user has logged in if their credentials are not stored, they will be presented with a view that lists each piece of functionality the app provides; currently only field management and pest sampling. This page acts as the home screen for the app.
