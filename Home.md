@@ -38,4 +38,12 @@ Initially, the user is presented with a list of sampling methods. See the PS_Sam
 
 Once continue is pressed, the user will be presented with a list of their fields and asked to select one to associate with this pest sample. See the PS_Field_List < ADD LINK HERE > page for more information. A pest sample must always be associated with a particular field, though in the future a user will have the option to create a new field from this page.
 
-After a user has selected a field, a determination must be made on where to go based on the sampling method. Currently, the only implemented sampling method is the Greenbug Sample. For Greenbug samples, a user will be taken to the Control Cost and Crop Value page of the pest sampler. See PS_Control_Cost_Crop_Value < ADD LINK HERE > page for more details. A user must select both a control cost and crop value, as these values will be used in making a treatment recommendation; therefore, if a user has not selected one or both of these values, an error popup will be generated once they click continue.
+After a user has selected a field, a determination must be made on where to go based on the sampling method. Currently, the only implemented sampling method is the Greenbug Sample. For Greenbug samples, a user will be taken to the Control Cost and Crop Value page of the pest sampler. See PS_Control_Cost_Crop_Value < ADD LINK HERE > page for more details. A user must select both a control cost and crop value, as these values will be used in making a treatment recommendation; therefore, if a user has not selected one or both of these values, an error popup will be generated once they click continue. Otherwise, they will continue to the Sample Stop pages.
+
+The Sample Stop pages provide the actual means of taking a pest sample. Here, the user must follow the instructions to collect insect samples from their fields. This process may be repeated many times; in the case of a Greenbug Sample, a user may have to take a minimum of 5 sample stops or a maximum of 30. See the PS_Sample_Stop page < ADD LINK HERE > for more info.
+
+After all samples have been taken, the user will continue to the PS_Notes_And_Other_Pests page < ADD LINK HERE >. This page provides a means for a user to record notes, or record any other pests discovered in their field. Once continue has been pressed on this page, the sample is complete and will be added to the associated field's history of samples. The user will then be taken to the overview page of this sample.
+
+# Future Work
+
+This app is still under development, though a prototype for Greenbug Samples is working, and read-only field management is in place. See the Future Work < ADD LINK HERE > page for more details.
