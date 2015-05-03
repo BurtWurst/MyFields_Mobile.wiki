@@ -12,6 +12,10 @@ All Field information will be loaded from the SelectionScreen < ADD LINK HERE > 
 
 
 
+# PS_Fields_List
+
+The Pest Sampler field list works very similar to the above description, except for the previous and next pages. The PS_Fields_List page's previous page will be the PS_Sample_Method < ADD LINK HERE > page, and its next page will be the PS_Control_Cost_And_Crop_Value < ADD LINK HERE > page.
+
 # Future Work
 
 There is no currently intended future work on this page. Fields will be editable from the SpecificFieldInfo < ADD LINK HERE > page, not the FieldsList; therefore, a user must select a Field to continue on to editing or viewing one.
