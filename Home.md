@@ -16,9 +16,7 @@ See the associated Design Document in the repository for more details about desi
 
 ## Home Screen and Startup
 
-The app achieves this by compartmentalizing each piece of functionality into its own separate views and data models. On startup, once the user has logged in if their credentials are not stored, they will be presented with a view that lists each piece of functionality the app provides; currently only field management and pest sampling. This page acts as the home screen for the app.
-
-< ADD SCREENSHOTS >
+The app achieves this by compartmentalizing each piece of functionality into its own separate views and data models. On startup, once the user has logged in if their credentials are not stored, they will be presented with a view that lists each piece of functionality the app provides; currently only field management and pest sampling. This page acts as the home screen for the app. See the SelectionScreen < ADD LINK HERE > page for more info.
 
 Once a user has selected one of these individual pieces of functionality, they will be taken to the set of views necessary for interacting with that functionality.
 
@@ -26,7 +24,7 @@ Once a user has selected one of these individual pieces of functionality, they w
 
 The field management side of the app is designed for a user to easily find information about their fields, access data about those individual fields, and in the future, make edits to that data that will later be synchronized to the website.
 
-To implement this ideal, the user is initially presented with a list of their fields. See the FieldList < ADD LINK HERE > page for reference.
+To implement this ideal, the user is initially presented with a list of their fields. See the [FieldsList page](https://github.com/BurtWurst/MyFields_Mobile/wiki/FieldsList) for reference.
 
 Once a user has selected a field, they are taken to the corresponding information page regarding that field. Currently, this will display information regarding that field, as well as a dropdown of pest sample history and planting history for that field. In the future, field information will also be editable from this page, though a user must go to a Planting < ADD LINK HERE > page or Pest Sample < ADD LINK HERE > page to edit those items. See SpecificFieldInfo < ADD LINK HERE > page for reference.
 
