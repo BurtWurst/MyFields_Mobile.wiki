@@ -16,7 +16,7 @@ See the associated Design Document in the repository for more details about desi
 
 ## Home Screen and Startup
 
-The app achieves this by compartmentalizing each piece of functionality into its own separate views and data models. On startup, once the user has logged in if their credentials are not stored, they will be presented with a view that lists each piece of functionality the app provides; currently only field management and pest sampling. This page acts as the home screen for the app. See the SelectionScreen < ADD LINK HERE > page for more info.
+The app achieves this by compartmentalizing each piece of functionality into its own separate views and data models. On startup, once the user has logged in if their credentials are not stored, they will be presented with a view that lists each piece of functionality the app provides; currently only field management and pest sampling. This page acts as the home screen for the app. See the [SelectionScreen page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Selection-Screen) for more info.
 
 Once a user has selected one of these individual pieces of functionality, they will be taken to the set of views necessary for interacting with that functionality.
 
