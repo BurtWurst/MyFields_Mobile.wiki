@@ -6,10 +6,14 @@ The purpose of this page is to list all of the features that would have been imp
 
 * Synchronization between the app and the API. This could not be achieved properly with the amount of time we had as well as the website that the app will eventually connect to is not finished as of now. 
 
+* Settings button in toolbar above Options Menu. 
+
 
 ##Future Work Android
 
 * Local data storage for all data pulled in from the API. 
+
+* Logout button
 
 ##Future Work iOS
 
