@@ -11,11 +11,11 @@ This page is reachable from two places; it can be reached either via [Selection 
 
 Note that when back is pressed from this page, a warning will be displayed to the user not to go back to the Pest Sampler, as this would be an invalid movement in the app. However, the back button is completely valid if reached from the Specific Field Info page. For this reason, a home button is also displayed at the bottom of the page.
 
-< ADD SCREENSHOT OF BACK WARNING >
+![Back Warning](https://github.com/BurtWurst/MyFields_Mobile/wiki/images/SpecificPestSampleInfoBackWarning.PNG)
 
 The user interface is designed to be a simple list, both to simplify the user interface and to support different types of pest samples. The following image shows the page for a Greenbug sample: 
 
-< ADD SCREENSHOT HERE > 
+![Greenbug Specific Sample Info](https://github.com/BurtWurst/MyFields_Mobile/wiki/images/SpecificPestSampleInfo.PNG)
 
 # Future Work
 
