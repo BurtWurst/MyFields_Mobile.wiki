@@ -8,14 +8,14 @@ The Fields List page will list each field that the user has entered into the sys
 
 The following page will be the [Field Specific Info page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Specific-Field-Info). See that page for more details. The previous page will be the [SelectionScreen page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Selection-Screen).
 
-All Field information will be loaded from the SelectionScreen < ADD LINK HERE > page, so this page does no behind-the-scenes work.
+All Field information will be loaded from the [Selection Screen page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Selection-Screen), so this page does no behind-the-scenes work.
 
 ![Fields List Page](https://github.com/BurtWurst/MyFields_Mobile/wiki/images/FieldsList.PNG)
 
-# PS_Fields_List
+# Pest Sampler Fields List
 
-The Pest Sampler field list works very similar to the above description, except for the previous and next pages. The PS_Fields_List page's previous page will be the PS_Sample_Method < ADD LINK HERE > page, and its next page will be the PS_Control_Cost_And_Crop_Value < ADD LINK HERE > page.
+The Pest Sampler field list works very similar to the above description, except for the previous and next pages. The PS_Fields_List page's previous page will be the [Pest Sampler Sample Method page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Sample-Method-Page), and its next page will be the PS_Control_Cost_And_Crop_Value < ADD LINK HERE > page.
 
 # Future Work
 
-There is no currently intended future work on this page. Fields will be editable from the SpecificFieldInfo < ADD LINK HERE > page, not the FieldsList; therefore, a user must select a Field to continue on to editing or viewing one.
+There is no currently intended future work on this page. Fields will be editable from the [Specific Field Info page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Specific-Field-Info), not the FieldsList; therefore, a user must select a Field to continue on to editing or viewing one.
