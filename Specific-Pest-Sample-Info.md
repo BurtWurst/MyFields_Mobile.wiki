@@ -19,7 +19,7 @@ Note that when back is pressed from this page, a warning will be displayed to th
 
 ![Back Warning](https://github.com/BurtWurst/MyFields_Mobile/wiki/images/SpecificPestSampleInfoBackWarning.PNG)
 
-The user interface is designed to be a simple list, both to simplify the user interface and to support different types of pest samples. The following image shows the page for a Greenbug sample: 
+The user interface is designed to be a simple list, both to simplify the user interface and to support different types of pest samples. The following image shows the page for a newly created Greenbug sample: 
 
 ![Greenbug Specific Sample Info](https://github.com/BurtWurst/MyFields_Mobile/wiki/images/SpecificPestSampleInfo.PNG)
 
