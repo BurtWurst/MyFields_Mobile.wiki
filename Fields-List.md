@@ -14,7 +14,7 @@ All Field information will be loaded from the [Selection Screen page](https://gi
 
 # Pest Sampler Fields List
 
-The Pest Sampler field list works very similar to the above description, except for the previous and next pages. The PS_Fields_List < ADD LINK HERE > page's previous page will be the [Pest Sampler Sample Method page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Sample-Method-Page), and its next page will be the [Pest Sampler Control Cost and Crop Value page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Control-Cost-and-Crop-Value) for a Greenbug Sample; other pages are possible in the future.
+The Pest Sampler field list works very similar to the above description, except for the previous and next pages. The [Pest Sampler Field List page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Sample-Field-List)'s previous page will be the [Pest Sampler Sample Method page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Sample-Method-Page), and its next page will be the [Pest Sampler Control Cost and Crop Value page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Control-Cost-and-Crop-Value) for a Greenbug Sample; other pages are possible in the future.
 
 # Future Work
 
