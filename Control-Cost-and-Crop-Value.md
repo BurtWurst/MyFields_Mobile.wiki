@@ -8,7 +8,7 @@ The control cost page is reachable via the pest sampler, as below. This page may
 
 [Selection Screen](https://github.com/BurtWurst/MyFields_Mobile/wiki/Selection-Screen) > [Sample Method](https://github.com/BurtWurst/MyFields_Mobile/wiki/Sample-Method-Page) > [Field List](https://github.com/BurtWurst/MyFields_Mobile/wiki/Sample-Field-List) > Control Cost and Crop Value.
 
-The previous page is the [Pest Sampler Field List page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Sample-Field-List). The next page will be the [Sample Stop](https://github.com/BurtWurst/MyFields_Mobile/wiki/Greenbug-Sample-Stop-Page) pages, which will be dependent on the sample method; a Greenbug sample stop is linked here.
+The previous page is the [Pest Sampler Field List page](https://github.com/BurtWurst/MyFields_Mobile/wiki/Sample-Field-List). The next page will be the Sample Stop pages, which will be dependent on the sample method; a [Greenbug Sample Stop](https://github.com/BurtWurst/MyFields_Mobile/wiki/Greenbug-Sample-Stop-Page) is linked here.
 
 The control cost and crop values are used in a lookup table to retrieve threshold values for the pest being sampled. These threshold values determine whether the pest population is above acceptable levels in the field, or whether the pest does not need to be treated.
 
