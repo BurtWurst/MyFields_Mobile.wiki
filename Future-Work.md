@@ -8,6 +8,7 @@ The purpose of this page is to list all of the features that would have been imp
 
 * Settings button in toolbar above Options Menu. 
 
+* As of right now, the pest sampler only includes the code for Greenbug pests. In the future, more sample methods should be added as they are provided. 
 
 ##Future Work Android
 
