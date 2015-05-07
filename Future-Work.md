@@ -10,6 +10,8 @@ The purpose of this page is to list all of the features that would have been imp
 
 * As of right now, the pest sampler only includes the code for Greenbug pests. In the future, more sample methods should be added as they are provided. 
 
+* The info that entered for the pest sampler should be editable in the future from the Specific Field List page. 
+
 ##Future Work Android
 
 * Local data storage for all data pulled in from the API. 
