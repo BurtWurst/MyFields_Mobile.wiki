@@ -14,20 +14,22 @@ The control cost and crop values are used in a lookup table to retrieve threshol
 
 These retrieved thresholds are used to determine a treatment recommendation for the field, depending on the sampled pest population. These values are critical to the pest sampler; therefore, they must be selected by the user. As such, an error popup is displayed to the user if one or both of the values are unselected. See below for reference:
 
-<INSERT ERROR PIC HERE>
+![Values Page Error](https://github.com/BurtWurst/MyFields_Mobile/wiki/images/ControlCostCropValueBadValues.PNG)
 
 The user interface is seen below:
 
-<INSERT UI PIC HERE>
+![Values Page](https://github.com/BurtWurst/MyFields_Mobile/wiki/images/ControlCostCropValue.PNG)
 
 This user interface is designed to be very simplistic, in line with the rest of the app. The costs are populated into drop down menus; a user may click on the relevant dropdown, and the list of values will be displayed to the user. They may then select the requisite value. See below for dropdown images:
 
-<INSERT DROPDOWN PICS HERE>
+![Crop Value](https://github.com/BurtWurst/MyFields_Mobile/wiki/images/ControlCostCropValueCropDropdown.PNG)
+
+![Control Cost](https://github.com/BurtWurst/MyFields_Mobile/wiki/images/ControlCostCropValueControlDropdown.PNG)
 
 
 The help text is a simple button which displays a popup with reference information, as seen below for a Greenbug sample:
 
-<INSERT HELP TEXT PICS HERE>
+![Values Help Text](https://github.com/BurtWurst/MyFields_Mobile/wiki/images/ControlCostCropValueHelp.PNG)
 
 # Future Work
 
